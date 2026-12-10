@@ -26,4 +26,4 @@ I focus on practical **blue-team operations**, **Zero Trust architecture**, **De
 
 ### Elsewhere
 
-[Code & Cypher](https://codeandcypher.com) · [LinkedIn](https://linkedin.com/in/joshuawortz) · [Mastodon](https://mastodon.social/@hlldvr) · [X](https://x.com/JoshuaWortz) · [ORCID](https://orcid.org/0009-0003-6722-1019) · [Gravatar](https://gravatar.com/wortzj)
+[Code & Cypher](https://codeandcypher.com) · [LinkedIn](https://linkedin.com/in/joshuawortz) · [Mastodon](https://infosec.exchange/@hlldvr) · [X](https://x.com/JoshuaWortz) · [ORCID](https://orcid.org/0009-0003-6722-1019) · [Gravatar](https://gravatar.com/wortzj)
